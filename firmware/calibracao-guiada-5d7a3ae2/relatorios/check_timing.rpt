@@ -3,7 +3,7 @@ Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanc
 | Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
 | Date         : Fri Nov 13 18:45:12 2026
 | Host         : santojuca-System-Product-Name running 64-bit Ubuntu 24.04.5 LTS
-| Command      : check_timing -verbose -file /home/santojuca/.codex/.chatgpt-projects/g-p-6a91af560a788191a5216a1bb50a03a5/output/calibracao-magnetica-guiada-20261113/resultado/check_timing.rpt
+| Command      : check_timing -verbose -file <build>/calibracao-magnetica-guiada-20261113/resultado/check_timing.rpt
 | Design       : top_reticula
 | Device       : 7a100t-csg324
 | Speed File   : -1  PRODUCTION 1.23 2018-06-13

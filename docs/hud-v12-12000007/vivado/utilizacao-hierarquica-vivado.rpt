@@ -3,7 +3,7 @@ Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanc
 | Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
 | Date         : Mon Nov 23 09:36:19 2026
 | Host         : santojuca-System-Product-Name running 64-bit Ubuntu 24.04.5 LTS
-| Command      : report_utilization -hierarchical -hierarchical_depth 10 -file /home/santojuca/.codex/.chatgpt-projects/g-p-6a91af560a788191a5216a1bb50a03a5/output/documentacao-vivado-20261123/utilizacao-hierarquica-vivado.rpt
+| Command      : report_utilization -hierarchical -hierarchical_depth 10 -file <build>/documentacao-vivado-20261123/utilizacao-hierarquica-vivado.rpt
 | Design       : top_reticula
 | Device       : xc7a100tcsg324-1
 | Speed File   : -1
