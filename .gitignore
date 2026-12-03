@@ -15,3 +15,13 @@ __pycache__/
 *.wdb
 vivado_pid*.str
 /obj_dir/
+
+# Configurações locais de ferramentas de edição
+.claude/
+CLAUDE.md
+AGENTS.md
+.cursor/
+.cursorrules
+.aider*
+.codex/
+.github/copilot-instructions.md
