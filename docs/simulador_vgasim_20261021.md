@@ -39,14 +39,4 @@ A mudança de modos operacionais pode demorar na simulação devido ao debounce 
 
 ## Ferramentas auxiliares
 
-| Ferramenta | Evidência disponível |
-| --- | --- |
-| Graphify | Relatório local com 106 nós, 101 arestas e 32 comunidades; não prova correção funcional |
-| Verible | Binário local identificado como v0.0-4296-g0f262651 e registros de lint |
-| Ponytail | Seis SKILL.md encontrados em `~/.agents/skills` |
-| Agent Skills | Mecanismo de distribuição por arquivos SKILL.md |
-| fernando-humanizer / fernando-clean-code | SKILL.md instalados em `~/.agents/skills`; fontes canônicas no repositório privado `santosJuca/fernando-ai-style` |
-| Playwright CLI | SKILL.md encontrada; não é parte dos testes da janela GTK |
-| Playwright MCP | Sem entrada identificada no `~/.codex/config.toml`; funcionamento não confirmado |
-
-Instalação de ferramenta e existência de Skill não devem ser confundidas com execução ou com cobertura de testes. Nenhuma dessas ferramentas adiciona funcionalidade ao bitstream publicado.
+O lint do RTL foi feito com Verible v0.0-4296-g0f262651.

@@ -4,7 +4,7 @@
 
 Implementação experimental em `feat/video-sd-overlay`, partindo de `0271499a8538135abc6291e512b421382337c7c2`. A branch e o HEAD eram exatamente esses no início. Já existiam nove arquivos rastreados modificados e recursos da integração física do ícone ainda não rastreados. Nenhuma alteração local foi descartada. Não houve commit, push, merge, programação JTAG, gravação de Flash ou escrita em cartão.
 
-O diretório desta execução é `validation/sd-video-20261030T173402Z/`. `initial.json` registra o estado anterior e os hashes de 255 arquivos. `before.tar` foi relido e conferido contra esses hashes. `initial.patch` preserva também o diff anterior. Os arquivos sincronizados do projeto ChatGPT em `sources/` não foram alterados.
+O diretório desta execução é `validation/sd-video-20261030T173402Z/`. `initial.json` registra o estado anterior e os hashes de 255 arquivos. `before.tar` foi relido e conferido contra esses hashes. `initial.patch` preserva também o diff anterior.
 
 A reprodução física permanece pendente. O leitor USB apresentava `/dev/sdc` com capacidade de **0 bytes** durante esta execução. Não foi possível conferir espaço livre atual, copiar ou mapear um vídeo real. A evidência anterior confirma somente o ícone físico, não vídeo. O novo bitstream usa o LBA **1000 exclusivamente do modelo de simulação** e não está provisionado para o cartão do usuário. É obrigatório recompilar a partir do mapa real antes da programação manual.
 
