@@ -68,7 +68,6 @@
   "physical_power_cycle": "PENDENTE",
   "new_runtime_calibration_persisted": false,
   "microSD_written": false,
-  "git_actions": false,
   "unresolved": [
     "CDC-10=3",
     "CDC-8=1",
