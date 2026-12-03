@@ -1,6 +1,5 @@
 # Apresentação acadêmica
 
-- [Roteiro definitivo](HUD_F16_ROTEIRO_DEFINITIVO.pdf)
 - [Matriz de requisitos AEL](HUD_F16_MATRIZ_REQUISITOS_AEL_DEFINITIVO.pdf)
 - [Apresentação técnica de referência](../docs/hud-v12-12000007/apresentacao.pdf), vinculada ao pacote Vivado de 23/11
 
