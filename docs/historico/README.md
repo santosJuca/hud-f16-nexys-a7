@@ -11,6 +11,6 @@ substituem aceites posteriores.
 
 Os offsets X892/Y−274, ganhos 4546/3727 e a montagem desse registro de 08/11 são
 históricos. O perfil recente 5D7A3AE2 usa offsets 67/−181/−226 e ganhos 3923/4004/4390,
-com calibração guiada e fallback3D. Nenhum coeficiente do perfil ativo foi trocado.
+com calibração guiada e fallback 3D. Nenhum coeficiente do perfil ativo foi trocado.
 Os caminhos de validation/ nos registros referem-se ao worktree de origem,
 `/home/santojuca/Downloads/hud-video-modos-20261106`, e não a cópias desses builds aqui.

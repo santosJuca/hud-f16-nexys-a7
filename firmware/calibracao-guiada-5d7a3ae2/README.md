@@ -142,8 +142,8 @@ não está incluído nesta publicação e o BIT não descobre automaticamente a 
 do arquivo em outro cartão. Não grave esse LBA em outro cartão sem conferir seu
 layout. O vídeo gravado é independente da atitude dos sensores.
 
-O ZIP contém `bitstream/`, `resultado/routed.dcp` e `flash/` com MCS SPIx1 de16MiB
-e recuperação anterior5D6E509A. Essas imagens são específicas da montagem ensaiada.
+O ZIP contém `bitstream/`, `resultado/routed.dcp` e `flash/` com MCS SPIx1 de 16 MiB
+e recuperação anterior 5D6E509A. Essas imagens são específicas da montagem ensaiada.
 Antes de substituir outra Flash, preserve um backup atual completo e confira placa,
 capacidade, seleção de configuração e hashes. O leitor temporário AMD deve ser
 obtido do Vivado instalado; não é redistribuído. O pacote não inclui comandos de

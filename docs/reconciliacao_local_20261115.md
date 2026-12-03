@@ -61,7 +61,7 @@ decisão e evidência. Os patches originais e SHA-256 estão em
 | Pipeline de instrumentos | Testes de equivalência, âncoras e rumo ao vivo estavam fora do pacote publicado | Recuperar e executar contra as fontes recentes |
 | SOLO/VOO/POUSO | Sequenciamento e espera por publicação já estão presentes; teste antigo esperava término da decolagem | Preservar a regra recente e a cobertura de publicação, sem restaurar comportamento antigo |
 | Composição, clipping, prioridades e esteira híbrida | Fontes recentes coincidem com o build final; comparadores visuais anteriores dependem de baseline externo | Não trocar código por um candidato anterior; manter estudos separados |
-| Bússola e inclinação | Heading alinhado e recuperação já incorporados; calibração de 08/11 é anterior à versão com perfil inicial 3D e calibração guiada 2D | Preservar perfil 67/−181/−226, ganhos 3923/4004/4390 e alinhamento81; arquivar os dados antigos |
+| Bússola e inclinação | Heading alinhado e recuperação já incorporados; calibração de 08/11 é anterior à versão com perfil inicial 3D e calibração guiada 2D | Preservar perfil 67/−181/−226, ganhos 3923/4004/4390 e alinhamento 81; arquivar os dados antigos |
 | MPU/I²C | Driver e teste completos de recuperação já estavam no pacote, mas o banco excedia o timeout anterior | Recuperar a execução com os tempos I²C originais; sem mudar RTL |
 | Orientação MPU | Teste local não rastreado verificava eixos e independência do heading | Incorporar o teste fora do snapshot, nas configurações anterior/corrigida |
 | Mira e LOCK | Passo fixo, limiar e travas independentes já presentes | Não reaplicar patches de 19/10; preservar testes existentes |
