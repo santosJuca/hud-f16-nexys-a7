@@ -25,7 +25,7 @@ QSPI e recuperação anterior. O vídeo do microSD não está incluído nesta pu
 | `routed.dcp` | `4f451a9d247de0b9cc79f640bd94840b25ac14ca425d6b5738a5400f8aad2bd3` |
 
 FPGA `xc7a100tcsg324-1`, Vivado 2026.1, USERCODE `5D7A3AE2`.
-Placa de bancada: Digilent `210292AD34F5A`. A publicação não programa hardware.
+Placa de bancada: Digilent `210292AD34F5A`.
 
 ## Calibrar na placa
 
@@ -120,7 +120,7 @@ Dependências: Python 3 e Icarus Verilog (`iverilog`/`vvp`). Nesta pasta:
 bash scripts/reproduzir-testes.sh
 ```
 
-A reprodução completa passou também nesta cópia isolada de publicação.
+A reprodução completa também foi executada com sucesso a partir desta pasta.
 São gerados vetores, executáveis e logs locais. Para implementar em nova pasta
 temporária usando o Vivado 2026.1 instalado:
 
@@ -128,9 +128,9 @@ temporária usando o Vivado 2026.1 instalado:
 VIVADO="/caminho/do/Vivado/2026.1/bin/vivado" bash scripts/reproduzir-build.sh
 ```
 
-Não executa JTAG, gravação Flash ou escrita no SD. Os fontes RTL, constraints,
-MIG e genéricos são os usados na implementação. No executor Python de regressão,
-foi removida apenas uma variável absoluta não utilizada para o empacotamento.
+Os scripts não programam a placa nem gravam Flash ou SD. Os fontes RTL, constraints,
+MIG e genéricos são os mesmos da implementação; a única diferença é uma variável de
+caminho absoluto, sem uso, removida do executor Python de regressão.
 [MANIFESTO.json](MANIFESTO.json) registra identidades e resultados.
 
 ## Vídeo, programação e recuperação

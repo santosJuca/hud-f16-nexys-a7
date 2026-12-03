@@ -4,15 +4,15 @@
 
 Implementação isolada da primeira calibração **2D diagonal e volátil**. Não é
 calibração 3D automática nem garantia de norte correto em qualquer ambiente.
-Resultados físicos: **NÃO VALIDADOS**. Não há BIT novo, JTAG, Flash ou SD nesta
-entrega. O resultado final de implementação está em `resultado-final.json`.
+Resultados físicos: **NÃO VALIDADOS**; nesta etapa não foi gerado BIT nem houve
+gravação na placa. O resultado final de implementação está em `resultado-final.json`.
 
 ## Base preservada e arquivos
 
 Base: USERCODE **5DE9E304**, SHA-256 do BIT aprovado
 `4f01b1aa2022a22bd587b0806f3b4a3a02d5696cea10ee1747f0eb6b45de5b3a`.
 A Flash foi preservada com a última identidade conhecida **5D6E509A**.
-Não houve consulta à placa nesta execução.
+A placa não foi consultada nesta etapa.
 
 O alinhamento atualmente compilado é **81°**. Os 148° (+67°) pertencem a uma
 etapa anterior; o ajuste posterior passou de 148° para 81° (−67°). Não substituímos
@@ -39,7 +39,7 @@ Arquivo existente modificado:
 
 `genericos.txt` acrescenta somente `ENABLE_MAG_GUIDED_CAL=1`. O default RTL é 0.
 Todos os demais arquivos HUD, sensores, constraints, modos, vídeo, DDR2, SPI e
-calibração inicial permanecem byte a byte iguais à base. Não houve ações Git.
+calibração inicial permanecem byte a byte iguais à base.
 
 ## Interface, sem conflito com os controles atuais
 
@@ -235,7 +235,7 @@ bash scripts/reproduzir-build.sh
 
 ## Validação física posterior
 
-Somente depois de um candidato identificado e uma autorização separada para JTAG:
+Roteiro para validar na placa, depois de gerar e identificar o BIT:
 
 1. Verificar boot/perfil inicial e `HDG BAD` quando pertinente, sem girar. Não é
    necessário recalibrar a cada ligação. A normalização magnética não é um GPS.
