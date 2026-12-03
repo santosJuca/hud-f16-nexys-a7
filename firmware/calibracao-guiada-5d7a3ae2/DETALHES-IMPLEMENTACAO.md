@@ -183,7 +183,7 @@ Referências: [datasheet Honeywell HMC5883L, registros e overflow](https://cdn-s
 Executar, sem hardware:
 
 ```
-bash "/home/santojuca/.codex/.chatgpt-projects/g-p-6a91af560a788191a5216a1bb50a03a5/output/calibracao-magnetica-guiada-20261113/scripts/reproduzir-testes.sh"
+bash scripts/reproduzir-testes.sh
 ```
 
 Requer Python3 e Icarus. A referência Python usa somente a biblioteca padrão.
@@ -230,7 +230,7 @@ Os avisos CDC históricos e o timing externo SPI não são automaticamente resol
 Para repetir o build em outra pasta, sem sobrescrever os resultados:
 
 ```
-bash "/home/santojuca/.codex/.chatgpt-projects/g-p-6a91af560a788191a5216a1bb50a03a5/output/calibracao-magnetica-guiada-20261113/scripts/reproduzir-build.sh"
+bash scripts/reproduzir-build.sh
 ```
 
 ## Validação física posterior
